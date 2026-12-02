@@ -29,3 +29,9 @@
 * [docs/park_docs/](base_docs/park_docs/) - Найденные документы нацпарков: паспорта
   маршрутов «Марий Чодра» и проект ПРД «Водлозерский», с разбором в README
 * [plan/report.md](plan/report.md) - Общий обзор плана реализации
+* [plan/db](plan/db) - Структура БД
+* [architecture](plan/architecture) - Техническая инфа об архитектуре
+* [methodology](plan/methodology) - Методология: как считать, что за 
+  параметры, откуда брать
+* [mockups](plan/mockups) - Примеры интерфейсов
+* [scenarios](plan/scenarios) - Базовые сценарии пользователей

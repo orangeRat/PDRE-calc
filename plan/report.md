@@ -21,6 +21,7 @@
 * [Архитектура Django и эпики](architecture/README.md)
 * [Методика расчёта](methodology/README.md)
 * [Поля форм](methodology/fields.md)
+* [Мокапы экранов](mockups/index.html)
 
 ## Как получается число
 

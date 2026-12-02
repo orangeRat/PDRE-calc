@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Калькулятор ПДРЕ · Марий Чодра</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="mockups.js" defer></script>
+</head>
+<body>
+  <div class="workspace">
+    <aside class="rail">
+      <a class="brand" href="#objects">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="25" height="25" viewBox="0 0 24 24" fill="none">
+            <path d="M3 19c4-3 7-3 10 0s6 2 8 0M3 15c4-3 7-3 10 0s6 2 8 0M4 10l5-6 4 5 3-3 4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span>Калькулятор<br><strong>ПДРЕ</strong></span>
+      </a>
+      <nav class="navigation" aria-label="Разделы">
+        <a href="#park" data-section="park"><span class="nav-icon" data-icon="park"></span>Парк</a>
+        <a href="#objects" data-section="objects"><span class="nav-icon" data-icon="objects"></span>Объекты</a>
+        <a href="#calculations" data-section="calculations"><span class="nav-icon" data-icon="calculations"></span>Расчёты</a>
+      </nav>
+      <div class="park-identity">
+        <span class="park-icon" data-icon="park"></span>
+        <div><small>Национальный парк</small><strong>Марий Чодра</strong></div>
+      </div>
+    </aside>
+    <div class="work-area">
+      <header class="topbar">
+        <nav id="breadcrumbs" class="breadcrumbs" aria-label="Хлебные крошки"></nav>
+        <span class="demo"><span></span>Демонстрационные данные</span>
+      </header>
+      <main id="screen" class="screen"></main>
+    </div>
+  </div>
+  <noscript>Для просмотра интерактивных мокапов включите JavaScript.</noscript>
+</body>
+</html>
